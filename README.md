@@ -15,6 +15,7 @@ A curated collection of useful apps and websites for Muslim users. Contributions
 - Muslim Pro - Quran, Prayer times, Qibla
   - WARNING! Muslim Pro sells user data to 3rd-party companies, including US military ([source](https://www.vice.com/en/article/us-military-location-data-xmode-locate-x/))
 - [IslamicFinder.org](https://www.islamicfinder.org/) - Prayer times, Qibla direction, Islamic calendar
+-  [SalahOrbit](https://salahorbit.com/prayer-times/) - Prayer times, Quran, Qibla and Islamic tools
 
 ### 📚 Study and learn
 
