@@ -32,6 +32,7 @@ A curated collection of useful apps and websites for Muslim users. Contributions
 - [Zoya](https://zoya.finance) - Portfolio tracker, Halal stock screener, Zakat calculator
   - [[Web](https://zoya.finance)][[iOS](https://apps.apple.com/us/app/zoya-halal-investing-app/id1447547610)] [[Android](https://play.google.com/store/apps/details?id=com.investroo.zoya&hl=en_US)]
 - [AAOIFI](https://aaoifi.com/) - Accounting and Auditing Organization for Islamic Institutions
+-  [CalcDeen](https://calcdeen.com) - Free zakat, nisab and Ramadan calculators with live prices
 
 ---
 
